@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Крестики-нолики</title>
+  <link rel="stylesheet" href="./style/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Крестики-нолики</h1>
+    <div id="status">Ходит: X</div>
+    <div class="scoreboard"></div>
+    <div id="board"></div>
+    <div class="controls">
+      <button id="restart">Новая игра</button>
+      <button id="reset-score">Сбросить счёт</button>
+      <button id="toggle-theme">Тёмная тема</button>
+    </div>
+    <div class="mode-select">
+      <label>
+        <input type="radio" name="mode" value="human" checked /> Играть вдвоём
+      </label>
+      <label>
+        <input type="radio" name="mode" value="ai" /> Против компьютера
+      </label>
+    </div>
+  </div>
+  <script src="./script/script.js"></script>
+</body>
+</html>
